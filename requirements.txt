@@ -1,0 +1,9 @@
+allocation_2027.csv                0.00 MB
+allocation_scenarios.csv           0.00 MB
+charging_ports_county.csv          0.00 MB
+ev_monthly_county.csv              0.27 MB
+ev_wa.db                          40.80 MB
+forecast_2027.csv                  0.00 MB
+model_metrics.csv                  0.00 MB
+processed.gitkeep                  0.00 MB
+vehicles_by_county_make.csv        0.09 MB

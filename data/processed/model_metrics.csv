@@ -1,0 +1,5 @@
+model,WAPE fold 1 (%),WAPE fold 2 (%),WAPE fold 3 (%),avg_MAE,avg_MAPE_%,avg_WAPE_%
+Naive (no growth),28.9,23.4,14.5,1306.9,24.8,22.3
+Repeat 12-month growth,5.4,8.1,11.8,545.2,10.3,8.4
+Linear Regression,14.2,8.4,5.9,548.8,9.0,9.5
+Random Forest,7.8,3.7,9.4,432.7,9.1,7.0

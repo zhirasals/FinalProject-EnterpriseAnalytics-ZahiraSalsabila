@@ -1,0 +1,40 @@
+County,level1_ports,level2_ports,dc_fast_ports,ports_now,stations
+Adams,0,10,38,48,11
+Asotin,0,4,6,10,4
+Benton,0,160,72,232,72
+Chelan,10,85,60,155,52
+Clallam,0,42,27,69,27
+Clark,0,366,158,524,167
+Columbia,0,4,1,5,2
+Cowlitz,0,12,26,38,12
+Douglas,0,4,15,19,8
+Ferry,0,5,4,9,3
+Franklin,0,58,20,78,30
+Garfield,0,0,0,0,0
+Grant,0,21,45,66,14
+Grays Harbor,0,51,54,105,25
+Island,0,50,10,60,27
+Jefferson,0,52,8,60,15
+King,0,3325,610,3935,1518
+Kitsap,0,119,86,205,64
+Kittitas,0,47,88,135,22
+Klickitat,0,13,6,19,10
+Lewis,0,18,68,86,35
+Lincoln,0,9,11,20,7
+Mason,0,19,0,19,10
+Okanogan,2,21,19,42,16
+Pacific,0,36,8,44,15
+Pend Oreille,0,11,22,33,6
+Pierce,0,434,185,619,199
+San Juan,2,40,2,44,22
+Skagit,0,151,79,230,49
+Skamania,0,9,1,10,2
+Snohomish,0,315,307,622,194
+Spokane,1,476,119,596,214
+Stevens,0,17,16,33,12
+Thurston,0,174,134,308,106
+Wahkiakum,0,1,1,2,2
+Walla Walla,0,81,29,110,29
+Whatcom,0,232,85,317,143
+Whitman,0,76,13,89,33
+Yakima,0,124,65,189,82

@@ -1,0 +1,1719 @@
+County,Make,Electric Vehicle Type,vehicles
+Adams,BMW,Battery Electric Vehicle (BEV),1
+Adams,CADILLAC,Battery Electric Vehicle (BEV),2
+Adams,CHEVROLET,Battery Electric Vehicle (BEV),6
+Adams,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),3
+Adams,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Adams,FORD,Battery Electric Vehicle (BEV),9
+Adams,FORD,Plug-in Hybrid Electric Vehicle (PHEV),5
+Adams,GMC,Battery Electric Vehicle (BEV),1
+Adams,HONDA,Battery Electric Vehicle (BEV),2
+Adams,HYUNDAI,Battery Electric Vehicle (BEV),1
+Adams,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Adams,JEEP,Battery Electric Vehicle (BEV),1
+Adams,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),12
+Adams,KIA,Battery Electric Vehicle (BEV),1
+Adams,KIA,Plug-in Hybrid Electric Vehicle (PHEV),3
+Adams,LUCID,Battery Electric Vehicle (BEV),1
+Adams,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Adams,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Adams,NISSAN,Battery Electric Vehicle (BEV),4
+Adams,RIVIAN,Battery Electric Vehicle (BEV),3
+Adams,SUBARU,Battery Electric Vehicle (BEV),2
+Adams,TESLA,Battery Electric Vehicle (BEV),82
+Adams,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),4
+Adams,VOLKSWAGEN,Battery Electric Vehicle (BEV),2
+Asotin,AUDI,Battery Electric Vehicle (BEV),1
+Asotin,BMW,Plug-in Hybrid Electric Vehicle (PHEV),3
+Asotin,CADILLAC,Battery Electric Vehicle (BEV),1
+Asotin,CHEVROLET,Battery Electric Vehicle (BEV),13
+Asotin,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),5
+Asotin,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),3
+Asotin,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Asotin,FORD,Battery Electric Vehicle (BEV),7
+Asotin,FORD,Plug-in Hybrid Electric Vehicle (PHEV),2
+Asotin,GMC,Battery Electric Vehicle (BEV),2
+Asotin,HONDA,Battery Electric Vehicle (BEV),4
+Asotin,HYUNDAI,Battery Electric Vehicle (BEV),1
+Asotin,JEEP,Battery Electric Vehicle (BEV),1
+Asotin,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),2
+Asotin,KIA,Battery Electric Vehicle (BEV),6
+Asotin,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),2
+Asotin,LUCID,Battery Electric Vehicle (BEV),1
+Asotin,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Asotin,MINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Asotin,NISSAN,Battery Electric Vehicle (BEV),7
+Asotin,RIVIAN,Battery Electric Vehicle (BEV),1
+Asotin,TESLA,Battery Electric Vehicle (BEV),43
+Asotin,TOYOTA,Battery Electric Vehicle (BEV),4
+Asotin,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),20
+Asotin,VOLKSWAGEN,Battery Electric Vehicle (BEV),2
+Asotin,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Benton,ACURA,Battery Electric Vehicle (BEV),2
+Benton,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Benton,AUDI,Battery Electric Vehicle (BEV),32
+Benton,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),25
+Benton,BENTLEY,Plug-in Hybrid Electric Vehicle (PHEV),2
+Benton,BMW,Battery Electric Vehicle (BEV),72
+Benton,BMW,Plug-in Hybrid Electric Vehicle (PHEV),124
+Benton,BRIGHTDROP,Battery Electric Vehicle (BEV),1
+Benton,CADILLAC,Battery Electric Vehicle (BEV),40
+Benton,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),4
+Benton,CHEVROLET,Battery Electric Vehicle (BEV),238
+Benton,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),104
+Benton,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),53
+Benton,DODGE,Battery Electric Vehicle (BEV),6
+Benton,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),7
+Benton,FIAT,Battery Electric Vehicle (BEV),7
+Benton,FISKER,Battery Electric Vehicle (BEV),2
+Benton,FORD,Battery Electric Vehicle (BEV),238
+Benton,FORD,Plug-in Hybrid Electric Vehicle (PHEV),92
+Benton,GENESIS,Battery Electric Vehicle (BEV),5
+Benton,GMC,Battery Electric Vehicle (BEV),12
+Benton,HONDA,Battery Electric Vehicle (BEV),65
+Benton,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),19
+Benton,HYUNDAI,Battery Electric Vehicle (BEV),98
+Benton,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),26
+Benton,JAGUAR,Battery Electric Vehicle (BEV),1
+Benton,JEEP,Battery Electric Vehicle (BEV),5
+Benton,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),136
+Benton,KIA,Battery Electric Vehicle (BEV),110
+Benton,KIA,Plug-in Hybrid Electric Vehicle (PHEV),75
+Benton,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Benton,LEXUS,Battery Electric Vehicle (BEV),7
+Benton,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),18
+Benton,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),4
+Benton,LUCID,Battery Electric Vehicle (BEV),12
+Benton,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),32
+Benton,MERCEDES-BENZ,Battery Electric Vehicle (BEV),31
+Benton,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),27
+Benton,MINI,Battery Electric Vehicle (BEV),4
+Benton,MINI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Benton,MITSUBISHI,Battery Electric Vehicle (BEV),4
+Benton,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),40
+Benton,NISSAN,Battery Electric Vehicle (BEV),137
+Benton,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Benton,POLESTAR,Battery Electric Vehicle (BEV),13
+Benton,PORSCHE,Battery Electric Vehicle (BEV),3
+Benton,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),10
+Benton,RAM,Battery Electric Vehicle (BEV),6
+Benton,RIVIAN,Battery Electric Vehicle (BEV),80
+Benton,SUBARU,Battery Electric Vehicle (BEV),67
+Benton,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),10
+Benton,TESLA,Battery Electric Vehicle (BEV),2142
+Benton,TH!NK,Battery Electric Vehicle (BEV),1
+Benton,TOYOTA,Battery Electric Vehicle (BEV),64
+Benton,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),231
+Benton,VINFAST,Battery Electric Vehicle (BEV),1
+Benton,VOLKSWAGEN,Battery Electric Vehicle (BEV),70
+Benton,VOLVO,Battery Electric Vehicle (BEV),7
+Benton,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),41
+Chelan,ACURA,Battery Electric Vehicle (BEV),1
+Chelan,AUDI,Battery Electric Vehicle (BEV),28
+Chelan,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),15
+Chelan,BMW,Battery Electric Vehicle (BEV),15
+Chelan,BMW,Plug-in Hybrid Electric Vehicle (PHEV),42
+Chelan,CADILLAC,Battery Electric Vehicle (BEV),13
+Chelan,CHEVROLET,Battery Electric Vehicle (BEV),185
+Chelan,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),29
+Chelan,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),12
+Chelan,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Chelan,FIAT,Battery Electric Vehicle (BEV),3
+Chelan,FORD,Battery Electric Vehicle (BEV),119
+Chelan,FORD,Plug-in Hybrid Electric Vehicle (PHEV),17
+Chelan,GENESIS,Battery Electric Vehicle (BEV),4
+Chelan,GMC,Battery Electric Vehicle (BEV),16
+Chelan,HONDA,Battery Electric Vehicle (BEV),48
+Chelan,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),4
+Chelan,HYUNDAI,Battery Electric Vehicle (BEV),59
+Chelan,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Chelan,JAGUAR,Battery Electric Vehicle (BEV),2
+Chelan,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),48
+Chelan,KIA,Battery Electric Vehicle (BEV),39
+Chelan,KIA,Plug-in Hybrid Electric Vehicle (PHEV),19
+Chelan,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),2
+Chelan,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),14
+Chelan,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),8
+Chelan,LUCID,Battery Electric Vehicle (BEV),5
+Chelan,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Chelan,MERCEDES-BENZ,Battery Electric Vehicle (BEV),8
+Chelan,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),5
+Chelan,MINI,Battery Electric Vehicle (BEV),1
+Chelan,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),9
+Chelan,NISSAN,Battery Electric Vehicle (BEV),118
+Chelan,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Chelan,POLESTAR,Battery Electric Vehicle (BEV),4
+Chelan,PORSCHE,Battery Electric Vehicle (BEV),10
+Chelan,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),6
+Chelan,RIVIAN,Battery Electric Vehicle (BEV),122
+Chelan,SUBARU,Battery Electric Vehicle (BEV),46
+Chelan,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),4
+Chelan,TESLA,Battery Electric Vehicle (BEV),802
+Chelan,TOYOTA,Battery Electric Vehicle (BEV),27
+Chelan,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),99
+Chelan,VOLKSWAGEN,Battery Electric Vehicle (BEV),38
+Chelan,VOLVO,Battery Electric Vehicle (BEV),8
+Chelan,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),36
+Clallam,ACURA,Battery Electric Vehicle (BEV),1
+Clallam,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Clallam,AUDI,Battery Electric Vehicle (BEV),13
+Clallam,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),7
+Clallam,BMW,Battery Electric Vehicle (BEV),14
+Clallam,BMW,Plug-in Hybrid Electric Vehicle (PHEV),31
+Clallam,CADILLAC,Battery Electric Vehicle (BEV),10
+Clallam,CHEVROLET,Battery Electric Vehicle (BEV),190
+Clallam,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),66
+Clallam,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),40
+Clallam,DODGE,Battery Electric Vehicle (BEV),1
+Clallam,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),5
+Clallam,FIAT,Battery Electric Vehicle (BEV),6
+Clallam,FORD,Battery Electric Vehicle (BEV),96
+Clallam,FORD,Plug-in Hybrid Electric Vehicle (PHEV),47
+Clallam,GENESIS,Battery Electric Vehicle (BEV),1
+Clallam,GMC,Battery Electric Vehicle (BEV),6
+Clallam,HONDA,Battery Electric Vehicle (BEV),32
+Clallam,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),12
+Clallam,HYUNDAI,Battery Electric Vehicle (BEV),67
+Clallam,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),21
+Clallam,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),49
+Clallam,KIA,Battery Electric Vehicle (BEV),72
+Clallam,KIA,Plug-in Hybrid Electric Vehicle (PHEV),48
+Clallam,LEXUS,Battery Electric Vehicle (BEV),3
+Clallam,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),13
+Clallam,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),3
+Clallam,LUCID,Battery Electric Vehicle (BEV),6
+Clallam,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),8
+Clallam,MERCEDES-BENZ,Battery Electric Vehicle (BEV),2
+Clallam,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),3
+Clallam,MINI,Battery Electric Vehicle (BEV),3
+Clallam,MITSUBISHI,Battery Electric Vehicle (BEV),1
+Clallam,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),8
+Clallam,NISSAN,Battery Electric Vehicle (BEV),175
+Clallam,POLESTAR,Battery Electric Vehicle (BEV),8
+Clallam,PORSCHE,Battery Electric Vehicle (BEV),1
+Clallam,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),5
+Clallam,RIVIAN,Battery Electric Vehicle (BEV),37
+Clallam,SMART,Battery Electric Vehicle (BEV),5
+Clallam,SUBARU,Battery Electric Vehicle (BEV),44
+Clallam,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),9
+Clallam,TESLA,Battery Electric Vehicle (BEV),473
+Clallam,TOYOTA,Battery Electric Vehicle (BEV),25
+Clallam,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),159
+Clallam,VOLKSWAGEN,Battery Electric Vehicle (BEV),82
+Clallam,VOLVO,Battery Electric Vehicle (BEV),5
+Clallam,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),21
+Clark,ACURA,Battery Electric Vehicle (BEV),13
+Clark,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Clark,AUDI,Battery Electric Vehicle (BEV),216
+Clark,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),102
+Clark,BENTLEY,Plug-in Hybrid Electric Vehicle (PHEV),1
+Clark,BMW,Battery Electric Vehicle (BEV),272
+Clark,BMW,Plug-in Hybrid Electric Vehicle (PHEV),417
+Clark,BRIGHTDROP,Battery Electric Vehicle (BEV),11
+Clark,CADILLAC,Battery Electric Vehicle (BEV),102
+Clark,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),7
+Clark,CHEVROLET,Battery Electric Vehicle (BEV),971
+Clark,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),301
+Clark,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),241
+Clark,DODGE,Battery Electric Vehicle (BEV),13
+Clark,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),19
+Clark,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Clark,FIAT,Battery Electric Vehicle (BEV),47
+Clark,FISKER,Battery Electric Vehicle (BEV),6
+Clark,FISKER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Clark,FORD,Battery Electric Vehicle (BEV),746
+Clark,FORD,Plug-in Hybrid Electric Vehicle (PHEV),291
+Clark,GENESIS,Battery Electric Vehicle (BEV),38
+Clark,GMC,Battery Electric Vehicle (BEV),38
+Clark,HONDA,Battery Electric Vehicle (BEV),169
+Clark,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),64
+Clark,HYUNDAI,Battery Electric Vehicle (BEV),740
+Clark,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),138
+Clark,JAGUAR,Battery Electric Vehicle (BEV),8
+Clark,JEEP,Battery Electric Vehicle (BEV),23
+Clark,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),508
+Clark,KIA,Battery Electric Vehicle (BEV),749
+Clark,KIA,Plug-in Hybrid Electric Vehicle (PHEV),302
+Clark,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Clark,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),7
+Clark,LEXUS,Battery Electric Vehicle (BEV),54
+Clark,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),125
+Clark,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),39
+Clark,LUCID,Battery Electric Vehicle (BEV),38
+Clark,MAZDA,Battery Electric Vehicle (BEV),3
+Clark,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),99
+Clark,MCLAREN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Clark,MERCEDES-BENZ,Battery Electric Vehicle (BEV),117
+Clark,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),85
+Clark,MINI,Battery Electric Vehicle (BEV),63
+Clark,MINI,Plug-in Hybrid Electric Vehicle (PHEV),10
+Clark,MITSUBISHI,Battery Electric Vehicle (BEV),3
+Clark,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),72
+Clark,NISSAN,Battery Electric Vehicle (BEV),857
+Clark,POLESTAR,Battery Electric Vehicle (BEV),128
+Clark,PORSCHE,Battery Electric Vehicle (BEV),62
+Clark,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),35
+Clark,RAM,Battery Electric Vehicle (BEV),2
+Clark,RIVIAN,Battery Electric Vehicle (BEV),447
+Clark,SMART,Battery Electric Vehicle (BEV),15
+Clark,SUBARU,Battery Electric Vehicle (BEV),314
+Clark,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),33
+Clark,TESLA,Battery Electric Vehicle (BEV),7641
+Clark,TH!NK,Battery Electric Vehicle (BEV),2
+Clark,TOYOTA,Battery Electric Vehicle (BEV),296
+Clark,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),1156
+Clark,VINFAST,Battery Electric Vehicle (BEV),1
+Clark,VOLKSWAGEN,Battery Electric Vehicle (BEV),522
+Clark,VOLVO,Battery Electric Vehicle (BEV),107
+Clark,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),296
+Columbia,CADILLAC,Battery Electric Vehicle (BEV),1
+Columbia,CHEVROLET,Battery Electric Vehicle (BEV),5
+Columbia,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),1
+Columbia,FORD,Battery Electric Vehicle (BEV),6
+Columbia,JEEP,Battery Electric Vehicle (BEV),1
+Columbia,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),1
+Columbia,KIA,Battery Electric Vehicle (BEV),1
+Columbia,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1
+Columbia,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Columbia,TESLA,Battery Electric Vehicle (BEV),6
+Columbia,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),2
+Columbia,VOLKSWAGEN,Battery Electric Vehicle (BEV),2
+Cowlitz,ACURA,Battery Electric Vehicle (BEV),1
+Cowlitz,AUDI,Battery Electric Vehicle (BEV),13
+Cowlitz,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Cowlitz,BMW,Battery Electric Vehicle (BEV),19
+Cowlitz,BMW,Plug-in Hybrid Electric Vehicle (PHEV),24
+Cowlitz,CADILLAC,Battery Electric Vehicle (BEV),20
+Cowlitz,CHEVROLET,Battery Electric Vehicle (BEV),117
+Cowlitz,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),38
+Cowlitz,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),23
+Cowlitz,DODGE,Battery Electric Vehicle (BEV),1
+Cowlitz,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Cowlitz,FIAT,Battery Electric Vehicle (BEV),8
+Cowlitz,FORD,Battery Electric Vehicle (BEV),97
+Cowlitz,FORD,Plug-in Hybrid Electric Vehicle (PHEV),40
+Cowlitz,GENESIS,Battery Electric Vehicle (BEV),2
+Cowlitz,GMC,Battery Electric Vehicle (BEV),3
+Cowlitz,HONDA,Battery Electric Vehicle (BEV),39
+Cowlitz,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),6
+Cowlitz,HYUNDAI,Battery Electric Vehicle (BEV),69
+Cowlitz,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),20
+Cowlitz,JEEP,Battery Electric Vehicle (BEV),3
+Cowlitz,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),50
+Cowlitz,KIA,Battery Electric Vehicle (BEV),58
+Cowlitz,KIA,Plug-in Hybrid Electric Vehicle (PHEV),20
+Cowlitz,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Cowlitz,LEXUS,Battery Electric Vehicle (BEV),5
+Cowlitz,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),9
+Cowlitz,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),3
+Cowlitz,LUCID,Battery Electric Vehicle (BEV),2
+Cowlitz,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),9
+Cowlitz,MERCEDES-BENZ,Battery Electric Vehicle (BEV),5
+Cowlitz,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),5
+Cowlitz,MINI,Battery Electric Vehicle (BEV),2
+Cowlitz,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),7
+Cowlitz,NISSAN,Battery Electric Vehicle (BEV),67
+Cowlitz,POLESTAR,Battery Electric Vehicle (BEV),9
+Cowlitz,PORSCHE,Battery Electric Vehicle (BEV),1
+Cowlitz,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Cowlitz,RAM,Battery Electric Vehicle (BEV),1
+Cowlitz,RIVIAN,Battery Electric Vehicle (BEV),37
+Cowlitz,SMART,Battery Electric Vehicle (BEV),2
+Cowlitz,SUBARU,Battery Electric Vehicle (BEV),32
+Cowlitz,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),3
+Cowlitz,TESLA,Battery Electric Vehicle (BEV),657
+Cowlitz,TOYOTA,Battery Electric Vehicle (BEV),39
+Cowlitz,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),108
+Cowlitz,VOLKSWAGEN,Battery Electric Vehicle (BEV),38
+Cowlitz,VOLVO,Battery Electric Vehicle (BEV),9
+Cowlitz,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),15
+Douglas,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Douglas,AUDI,Battery Electric Vehicle (BEV),13
+Douglas,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Douglas,BMW,Battery Electric Vehicle (BEV),5
+Douglas,BMW,Plug-in Hybrid Electric Vehicle (PHEV),17
+Douglas,CADILLAC,Battery Electric Vehicle (BEV),5
+Douglas,CHEVROLET,Battery Electric Vehicle (BEV),30
+Douglas,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),15
+Douglas,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),4
+Douglas,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),4
+Douglas,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Douglas,FIAT,Battery Electric Vehicle (BEV),1
+Douglas,FORD,Battery Electric Vehicle (BEV),48
+Douglas,FORD,Plug-in Hybrid Electric Vehicle (PHEV),10
+Douglas,GMC,Battery Electric Vehicle (BEV),3
+Douglas,HONDA,Battery Electric Vehicle (BEV),22
+Douglas,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),2
+Douglas,HYUNDAI,Battery Electric Vehicle (BEV),20
+Douglas,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Douglas,JEEP,Battery Electric Vehicle (BEV),1
+Douglas,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),27
+Douglas,KIA,Battery Electric Vehicle (BEV),15
+Douglas,KIA,Plug-in Hybrid Electric Vehicle (PHEV),10
+Douglas,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Douglas,LEXUS,Battery Electric Vehicle (BEV),4
+Douglas,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),5
+Douglas,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),4
+Douglas,LUCID,Battery Electric Vehicle (BEV),1
+Douglas,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),4
+Douglas,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),1
+Douglas,MINI,Battery Electric Vehicle (BEV),1
+Douglas,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Douglas,NISSAN,Battery Electric Vehicle (BEV),45
+Douglas,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Douglas,PORSCHE,Battery Electric Vehicle (BEV),3
+Douglas,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Douglas,RIVIAN,Battery Electric Vehicle (BEV),26
+Douglas,SUBARU,Battery Electric Vehicle (BEV),20
+Douglas,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),3
+Douglas,TESLA,Battery Electric Vehicle (BEV),295
+Douglas,TOYOTA,Battery Electric Vehicle (BEV),27
+Douglas,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),26
+Douglas,VOLKSWAGEN,Battery Electric Vehicle (BEV),11
+Douglas,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),5
+Ferry,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Ferry,BMW,Plug-in Hybrid Electric Vehicle (PHEV),2
+Ferry,CHEVROLET,Battery Electric Vehicle (BEV),7
+Ferry,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),1
+Ferry,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Ferry,FORD,Battery Electric Vehicle (BEV),1
+Ferry,FORD,Plug-in Hybrid Electric Vehicle (PHEV),1
+Ferry,HYUNDAI,Battery Electric Vehicle (BEV),3
+Ferry,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),2
+Ferry,KIA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Ferry,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1
+Ferry,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Ferry,NISSAN,Battery Electric Vehicle (BEV),4
+Ferry,TESLA,Battery Electric Vehicle (BEV),31
+Ferry,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),9
+Ferry,VOLKSWAGEN,Battery Electric Vehicle (BEV),1
+Franklin,AUDI,Battery Electric Vehicle (BEV),4
+Franklin,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),8
+Franklin,BMW,Battery Electric Vehicle (BEV),13
+Franklin,BMW,Plug-in Hybrid Electric Vehicle (PHEV),32
+Franklin,BRIGHTDROP,Battery Electric Vehicle (BEV),1
+Franklin,CADILLAC,Battery Electric Vehicle (BEV),16
+Franklin,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),2
+Franklin,CHEVROLET,Battery Electric Vehicle (BEV),76
+Franklin,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),31
+Franklin,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),13
+Franklin,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),4
+Franklin,FIAT,Battery Electric Vehicle (BEV),3
+Franklin,FISKER,Battery Electric Vehicle (BEV),2
+Franklin,FORD,Battery Electric Vehicle (BEV),67
+Franklin,FORD,Plug-in Hybrid Electric Vehicle (PHEV),30
+Franklin,GMC,Battery Electric Vehicle (BEV),2
+Franklin,HONDA,Battery Electric Vehicle (BEV),21
+Franklin,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Franklin,HYUNDAI,Battery Electric Vehicle (BEV),27
+Franklin,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Franklin,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),37
+Franklin,KIA,Battery Electric Vehicle (BEV),32
+Franklin,KIA,Plug-in Hybrid Electric Vehicle (PHEV),12
+Franklin,LEXUS,Battery Electric Vehicle (BEV),1
+Franklin,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),5
+Franklin,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Franklin,LUCID,Battery Electric Vehicle (BEV),1
+Franklin,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),13
+Franklin,MERCEDES-BENZ,Battery Electric Vehicle (BEV),2
+Franklin,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),5
+Franklin,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),19
+Franklin,NISSAN,Battery Electric Vehicle (BEV),37
+Franklin,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Franklin,POLESTAR,Battery Electric Vehicle (BEV),2
+Franklin,PORSCHE,Battery Electric Vehicle (BEV),1
+Franklin,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),3
+Franklin,RIVIAN,Battery Electric Vehicle (BEV),11
+Franklin,SUBARU,Battery Electric Vehicle (BEV),19
+Franklin,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),1
+Franklin,TESLA,Battery Electric Vehicle (BEV),780
+Franklin,TOYOTA,Battery Electric Vehicle (BEV),9
+Franklin,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),49
+Franklin,VOLKSWAGEN,Battery Electric Vehicle (BEV),12
+Franklin,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),3
+Garfield,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Garfield,FORD,Plug-in Hybrid Electric Vehicle (PHEV),1
+Garfield,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),1
+Garfield,NISSAN,Battery Electric Vehicle (BEV),2
+Garfield,TESLA,Battery Electric Vehicle (BEV),2
+Garfield,TOYOTA,Battery Electric Vehicle (BEV),1
+Garfield,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grant,ACURA,Battery Electric Vehicle (BEV),3
+Grant,AUDI,Battery Electric Vehicle (BEV),9
+Grant,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Grant,BMW,Battery Electric Vehicle (BEV),11
+Grant,BMW,Plug-in Hybrid Electric Vehicle (PHEV),30
+Grant,CADILLAC,Battery Electric Vehicle (BEV),13
+Grant,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grant,CHEVROLET,Battery Electric Vehicle (BEV),69
+Grant,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),44
+Grant,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),20
+Grant,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),3
+Grant,FIAT,Battery Electric Vehicle (BEV),1
+Grant,FORD,Battery Electric Vehicle (BEV),90
+Grant,FORD,Plug-in Hybrid Electric Vehicle (PHEV),28
+Grant,GMC,Battery Electric Vehicle (BEV),8
+Grant,HONDA,Battery Electric Vehicle (BEV),22
+Grant,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Grant,HYUNDAI,Battery Electric Vehicle (BEV),24
+Grant,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Grant,JEEP,Battery Electric Vehicle (BEV),2
+Grant,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),74
+Grant,KIA,Battery Electric Vehicle (BEV),23
+Grant,KIA,Plug-in Hybrid Electric Vehicle (PHEV),14
+Grant,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grant,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),5
+Grant,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),3
+Grant,LUCID,Battery Electric Vehicle (BEV),3
+Grant,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),7
+Grant,MCLAREN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grant,MERCEDES-BENZ,Battery Electric Vehicle (BEV),4
+Grant,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),4
+Grant,MINI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Grant,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),7
+Grant,NISSAN,Battery Electric Vehicle (BEV),39
+Grant,POLESTAR,Battery Electric Vehicle (BEV),2
+Grant,PORSCHE,Battery Electric Vehicle (BEV),6
+Grant,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Grant,RIVIAN,Battery Electric Vehicle (BEV),27
+Grant,SUBARU,Battery Electric Vehicle (BEV),5
+Grant,TESLA,Battery Electric Vehicle (BEV),627
+Grant,TOYOTA,Battery Electric Vehicle (BEV),19
+Grant,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),55
+Grant,VOLKSWAGEN,Battery Electric Vehicle (BEV),16
+Grant,VOLVO,Battery Electric Vehicle (BEV),1
+Grant,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),7
+Grays Harbor,ACURA,Battery Electric Vehicle (BEV),3
+Grays Harbor,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grays Harbor,AUDI,Battery Electric Vehicle (BEV),7
+Grays Harbor,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Grays Harbor,BMW,Battery Electric Vehicle (BEV),11
+Grays Harbor,BMW,Plug-in Hybrid Electric Vehicle (PHEV),17
+Grays Harbor,BRIGHTDROP,Battery Electric Vehicle (BEV),1
+Grays Harbor,CADILLAC,Battery Electric Vehicle (BEV),6
+Grays Harbor,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),2
+Grays Harbor,CHEVROLET,Battery Electric Vehicle (BEV),134
+Grays Harbor,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),35
+Grays Harbor,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),22
+Grays Harbor,DODGE,Battery Electric Vehicle (BEV),3
+Grays Harbor,FIAT,Battery Electric Vehicle (BEV),9
+Grays Harbor,FORD,Battery Electric Vehicle (BEV),79
+Grays Harbor,FORD,Plug-in Hybrid Electric Vehicle (PHEV),53
+Grays Harbor,GENESIS,Battery Electric Vehicle (BEV),3
+Grays Harbor,GMC,Battery Electric Vehicle (BEV),3
+Grays Harbor,HONDA,Battery Electric Vehicle (BEV),14
+Grays Harbor,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),8
+Grays Harbor,HYUNDAI,Battery Electric Vehicle (BEV),39
+Grays Harbor,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Grays Harbor,JAGUAR,Battery Electric Vehicle (BEV),1
+Grays Harbor,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),64
+Grays Harbor,KIA,Battery Electric Vehicle (BEV),48
+Grays Harbor,KIA,Plug-in Hybrid Electric Vehicle (PHEV),28
+Grays Harbor,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grays Harbor,LEXUS,Battery Electric Vehicle (BEV),2
+Grays Harbor,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),2
+Grays Harbor,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),6
+Grays Harbor,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),7
+Grays Harbor,MERCEDES-BENZ,Battery Electric Vehicle (BEV),3
+Grays Harbor,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),2
+Grays Harbor,MINI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Grays Harbor,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Grays Harbor,NISSAN,Battery Electric Vehicle (BEV),49
+Grays Harbor,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grays Harbor,POLESTAR,Battery Electric Vehicle (BEV),2
+Grays Harbor,PORSCHE,Battery Electric Vehicle (BEV),1
+Grays Harbor,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grays Harbor,RIVIAN,Battery Electric Vehicle (BEV),20
+Grays Harbor,SMART,Battery Electric Vehicle (BEV),1
+Grays Harbor,SUBARU,Battery Electric Vehicle (BEV),17
+Grays Harbor,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),1
+Grays Harbor,TESLA,Battery Electric Vehicle (BEV),365
+Grays Harbor,TOYOTA,Battery Electric Vehicle (BEV),30
+Grays Harbor,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),66
+Grays Harbor,VOLKSWAGEN,Battery Electric Vehicle (BEV),33
+Grays Harbor,VOLVO,Battery Electric Vehicle (BEV),6
+Grays Harbor,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),14
+Island,ACURA,Battery Electric Vehicle (BEV),8
+Island,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Island,AUDI,Battery Electric Vehicle (BEV),41
+Island,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),28
+Island,BMW,Battery Electric Vehicle (BEV),26
+Island,BMW,Plug-in Hybrid Electric Vehicle (PHEV),65
+Island,CADILLAC,Battery Electric Vehicle (BEV),26
+Island,CHEVROLET,Battery Electric Vehicle (BEV),261
+Island,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),78
+Island,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),35
+Island,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),4
+Island,FIAT,Battery Electric Vehicle (BEV),12
+Island,FISKER,Battery Electric Vehicle (BEV),3
+Island,FORD,Battery Electric Vehicle (BEV),152
+Island,FORD,Plug-in Hybrid Electric Vehicle (PHEV),52
+Island,GENESIS,Battery Electric Vehicle (BEV),3
+Island,GMC,Battery Electric Vehicle (BEV),4
+Island,HONDA,Battery Electric Vehicle (BEV),26
+Island,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),15
+Island,HYUNDAI,Battery Electric Vehicle (BEV),165
+Island,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),31
+Island,JAGUAR,Battery Electric Vehicle (BEV),2
+Island,JEEP,Battery Electric Vehicle (BEV),1
+Island,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),76
+Island,KIA,Battery Electric Vehicle (BEV),127
+Island,KIA,Plug-in Hybrid Electric Vehicle (PHEV),68
+Island,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Island,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Island,LEXUS,Battery Electric Vehicle (BEV),10
+Island,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),25
+Island,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),8
+Island,LUCID,Battery Electric Vehicle (BEV),9
+Island,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),19
+Island,MERCEDES-BENZ,Battery Electric Vehicle (BEV),24
+Island,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),14
+Island,MINI,Battery Electric Vehicle (BEV),10
+Island,MINI,Plug-in Hybrid Electric Vehicle (PHEV),7
+Island,MITSUBISHI,Battery Electric Vehicle (BEV),2
+Island,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),8
+Island,NISSAN,Battery Electric Vehicle (BEV),196
+Island,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Island,POLESTAR,Battery Electric Vehicle (BEV),13
+Island,PORSCHE,Battery Electric Vehicle (BEV),14
+Island,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),13
+Island,RIVIAN,Battery Electric Vehicle (BEV),113
+Island,SMART,Battery Electric Vehicle (BEV),3
+Island,SUBARU,Battery Electric Vehicle (BEV),38
+Island,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),8
+Island,TESLA,Battery Electric Vehicle (BEV),1059
+Island,TOYOTA,Battery Electric Vehicle (BEV),33
+Island,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),181
+Island,VOLKSWAGEN,Battery Electric Vehicle (BEV),125
+Island,VOLVO,Battery Electric Vehicle (BEV),48
+Island,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),68
+Jefferson,ACURA,Battery Electric Vehicle (BEV),2
+Jefferson,AUDI,Battery Electric Vehicle (BEV),15
+Jefferson,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),15
+Jefferson,BMW,Battery Electric Vehicle (BEV),20
+Jefferson,BMW,Plug-in Hybrid Electric Vehicle (PHEV),26
+Jefferson,BRIGHTDROP,Battery Electric Vehicle (BEV),1
+Jefferson,CADILLAC,Battery Electric Vehicle (BEV),8
+Jefferson,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),1
+Jefferson,CHEVROLET,Battery Electric Vehicle (BEV),192
+Jefferson,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),49
+Jefferson,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),15
+Jefferson,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Jefferson,FIAT,Battery Electric Vehicle (BEV),14
+Jefferson,FORD,Battery Electric Vehicle (BEV),67
+Jefferson,FORD,Plug-in Hybrid Electric Vehicle (PHEV),37
+Jefferson,GENESIS,Battery Electric Vehicle (BEV),5
+Jefferson,GMC,Battery Electric Vehicle (BEV),3
+Jefferson,HONDA,Battery Electric Vehicle (BEV),13
+Jefferson,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),10
+Jefferson,HYUNDAI,Battery Electric Vehicle (BEV),105
+Jefferson,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),9
+Jefferson,JAGUAR,Battery Electric Vehicle (BEV),1
+Jefferson,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),19
+Jefferson,KIA,Battery Electric Vehicle (BEV),68
+Jefferson,KIA,Plug-in Hybrid Electric Vehicle (PHEV),36
+Jefferson,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),2
+Jefferson,LEXUS,Battery Electric Vehicle (BEV),3
+Jefferson,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),3
+Jefferson,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Jefferson,LUCID,Battery Electric Vehicle (BEV),1
+Jefferson,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),3
+Jefferson,MERCEDES-BENZ,Battery Electric Vehicle (BEV),8
+Jefferson,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),5
+Jefferson,MINI,Battery Electric Vehicle (BEV),6
+Jefferson,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),8
+Jefferson,NISSAN,Battery Electric Vehicle (BEV),185
+Jefferson,POLESTAR,Battery Electric Vehicle (BEV),6
+Jefferson,PORSCHE,Battery Electric Vehicle (BEV),2
+Jefferson,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Jefferson,RIVIAN,Battery Electric Vehicle (BEV),44
+Jefferson,SMART,Battery Electric Vehicle (BEV),6
+Jefferson,SUBARU,Battery Electric Vehicle (BEV),29
+Jefferson,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),4
+Jefferson,TESLA,Battery Electric Vehicle (BEV),347
+Jefferson,TOYOTA,Battery Electric Vehicle (BEV),25
+Jefferson,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),148
+Jefferson,VOLKSWAGEN,Battery Electric Vehicle (BEV),68
+Jefferson,VOLVO,Battery Electric Vehicle (BEV),24
+Jefferson,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),40
+King,ACURA,Battery Electric Vehicle (BEV),166
+King,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),42
+King,ASTON MARTIN,Plug-in Hybrid Electric Vehicle (PHEV),1
+King,AUDI,Battery Electric Vehicle (BEV),2349
+King,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),1146
+King,AZURE DYNAMICS,Battery Electric Vehicle (BEV),1
+King,BENTLEY,Plug-in Hybrid Electric Vehicle (PHEV),8
+King,BMW,Battery Electric Vehicle (BEV),3416
+King,BMW,Plug-in Hybrid Electric Vehicle (PHEV),3754
+King,BRIGHTDROP,Battery Electric Vehicle (BEV),39
+King,CADILLAC,Battery Electric Vehicle (BEV),1429
+King,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),22
+King,CHEVROLET,Battery Electric Vehicle (BEV),6577
+King,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),1381
+King,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),1622
+King,DODGE,Battery Electric Vehicle (BEV),27
+King,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),205
+King,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),45
+King,FIAT,Battery Electric Vehicle (BEV),440
+King,FISKER,Battery Electric Vehicle (BEV),47
+King,FISKER,Plug-in Hybrid Electric Vehicle (PHEV),1
+King,FORD,Battery Electric Vehicle (BEV),4654
+King,FORD,Plug-in Hybrid Electric Vehicle (PHEV),1306
+King,GENESIS,Battery Electric Vehicle (BEV),326
+King,GMC,Battery Electric Vehicle (BEV),223
+King,HONDA,Battery Electric Vehicle (BEV),847
+King,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),348
+King,HYUNDAI,Battery Electric Vehicle (BEV),5714
+King,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),541
+King,JAGUAR,Battery Electric Vehicle (BEV),58
+King,JEEP,Battery Electric Vehicle (BEV),35
+King,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),2037
+King,KARMA,Plug-in Hybrid Electric Vehicle (PHEV),3
+King,KIA,Battery Electric Vehicle (BEV),4785
+King,KIA,Plug-in Hybrid Electric Vehicle (PHEV),1750
+King,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),22
+King,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),159
+King,LEXUS,Battery Electric Vehicle (BEV),501
+King,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),635
+King,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),155
+King,LUCID,Battery Electric Vehicle (BEV),605
+King,MASERATI,Battery Electric Vehicle (BEV),1
+King,MAZDA,Battery Electric Vehicle (BEV),14
+King,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),691
+King,MCLAREN,Plug-in Hybrid Electric Vehicle (PHEV),11
+King,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1325
+King,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),674
+King,MINI,Battery Electric Vehicle (BEV),646
+King,MINI,Plug-in Hybrid Electric Vehicle (PHEV),126
+King,MITSUBISHI,Battery Electric Vehicle (BEV),19
+King,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),495
+King,NISSAN,Battery Electric Vehicle (BEV),7312
+King,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),12
+King,POLESTAR,Battery Electric Vehicle (BEV),1098
+King,PORSCHE,Battery Electric Vehicle (BEV),1035
+King,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),417
+King,RAM,Battery Electric Vehicle (BEV),11
+King,RIVIAN,Battery Electric Vehicle (BEV),5612
+King,ROLLS-ROYCE,Battery Electric Vehicle (BEV),2
+King,SMART,Battery Electric Vehicle (BEV),89
+King,SUBARU,Battery Electric Vehicle (BEV),1102
+King,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),159
+King,TESLA,Battery Electric Vehicle (BEV),63062
+King,TH!NK,Battery Electric Vehicle (BEV),1
+King,TOYOTA,Battery Electric Vehicle (BEV),1382
+King,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),4231
+King,VINFAST,Battery Electric Vehicle (BEV),1
+King,VOLKSWAGEN,Battery Electric Vehicle (BEV),3732
+King,VOLVO,Battery Electric Vehicle (BEV),1828
+King,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),3075
+Kitsap,ACURA,Battery Electric Vehicle (BEV),7
+Kitsap,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),6
+Kitsap,AUDI,Battery Electric Vehicle (BEV),126
+Kitsap,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),86
+Kitsap,BMW,Battery Electric Vehicle (BEV),161
+Kitsap,BMW,Plug-in Hybrid Electric Vehicle (PHEV),252
+Kitsap,BRIGHTDROP,Battery Electric Vehicle (BEV),3
+Kitsap,CADILLAC,Battery Electric Vehicle (BEV),68
+Kitsap,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),4
+Kitsap,CHEVROLET,Battery Electric Vehicle (BEV),690
+Kitsap,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),177
+Kitsap,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),135
+Kitsap,DODGE,Battery Electric Vehicle (BEV),11
+Kitsap,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),21
+Kitsap,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Kitsap,FIAT,Battery Electric Vehicle (BEV),29
+Kitsap,FISKER,Battery Electric Vehicle (BEV),7
+Kitsap,FISKER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Kitsap,FORD,Battery Electric Vehicle (BEV),519
+Kitsap,FORD,Plug-in Hybrid Electric Vehicle (PHEV),182
+Kitsap,GENESIS,Battery Electric Vehicle (BEV),20
+Kitsap,GMC,Battery Electric Vehicle (BEV),22
+Kitsap,HONDA,Battery Electric Vehicle (BEV),131
+Kitsap,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),27
+Kitsap,HYUNDAI,Battery Electric Vehicle (BEV),481
+Kitsap,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),67
+Kitsap,JAGUAR,Battery Electric Vehicle (BEV),5
+Kitsap,JEEP,Battery Electric Vehicle (BEV),11
+Kitsap,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),262
+Kitsap,KIA,Battery Electric Vehicle (BEV),467
+Kitsap,KIA,Plug-in Hybrid Electric Vehicle (PHEV),211
+Kitsap,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),8
+Kitsap,LEXUS,Battery Electric Vehicle (BEV),35
+Kitsap,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),47
+Kitsap,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),20
+Kitsap,LUCID,Battery Electric Vehicle (BEV),32
+Kitsap,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),79
+Kitsap,MERCEDES-BENZ,Battery Electric Vehicle (BEV),59
+Kitsap,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),40
+Kitsap,MINI,Battery Electric Vehicle (BEV),73
+Kitsap,MINI,Plug-in Hybrid Electric Vehicle (PHEV),17
+Kitsap,MITSUBISHI,Battery Electric Vehicle (BEV),2
+Kitsap,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),26
+Kitsap,NISSAN,Battery Electric Vehicle (BEV),762
+Kitsap,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Kitsap,POLESTAR,Battery Electric Vehicle (BEV),52
+Kitsap,PORSCHE,Battery Electric Vehicle (BEV),41
+Kitsap,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),30
+Kitsap,RIVIAN,Battery Electric Vehicle (BEV),528
+Kitsap,ROLLS-ROYCE,Battery Electric Vehicle (BEV),1
+Kitsap,SMART,Battery Electric Vehicle (BEV),17
+Kitsap,SUBARU,Battery Electric Vehicle (BEV),134
+Kitsap,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),16
+Kitsap,TESLA,Battery Electric Vehicle (BEV),3093
+Kitsap,TOYOTA,Battery Electric Vehicle (BEV),105
+Kitsap,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),434
+Kitsap,VOLKSWAGEN,Battery Electric Vehicle (BEV),348
+Kitsap,VOLVO,Battery Electric Vehicle (BEV),131
+Kitsap,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),226
+Kittitas,ACURA,Battery Electric Vehicle (BEV),1
+Kittitas,AUDI,Battery Electric Vehicle (BEV),28
+Kittitas,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),12
+Kittitas,BMW,Battery Electric Vehicle (BEV),7
+Kittitas,BMW,Plug-in Hybrid Electric Vehicle (PHEV),33
+Kittitas,CADILLAC,Battery Electric Vehicle (BEV),20
+Kittitas,CHEVROLET,Battery Electric Vehicle (BEV),63
+Kittitas,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),15
+Kittitas,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),6
+Kittitas,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Kittitas,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Kittitas,FORD,Battery Electric Vehicle (BEV),64
+Kittitas,FORD,Plug-in Hybrid Electric Vehicle (PHEV),15
+Kittitas,GMC,Battery Electric Vehicle (BEV),4
+Kittitas,HONDA,Battery Electric Vehicle (BEV),11
+Kittitas,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Kittitas,HYUNDAI,Battery Electric Vehicle (BEV),37
+Kittitas,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Kittitas,JAGUAR,Battery Electric Vehicle (BEV),1
+Kittitas,JEEP,Battery Electric Vehicle (BEV),1
+Kittitas,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),29
+Kittitas,KIA,Battery Electric Vehicle (BEV),36
+Kittitas,KIA,Plug-in Hybrid Electric Vehicle (PHEV),14
+Kittitas,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),6
+Kittitas,LEXUS,Battery Electric Vehicle (BEV),2
+Kittitas,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),2
+Kittitas,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),4
+Kittitas,LUCID,Battery Electric Vehicle (BEV),6
+Kittitas,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),8
+Kittitas,MERCEDES-BENZ,Battery Electric Vehicle (BEV),12
+Kittitas,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),11
+Kittitas,MINI,Battery Electric Vehicle (BEV),2
+Kittitas,MINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Kittitas,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Kittitas,NISSAN,Battery Electric Vehicle (BEV),21
+Kittitas,POLESTAR,Battery Electric Vehicle (BEV),9
+Kittitas,PORSCHE,Battery Electric Vehicle (BEV),11
+Kittitas,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Kittitas,RIVIAN,Battery Electric Vehicle (BEV),81
+Kittitas,SMART,Battery Electric Vehicle (BEV),2
+Kittitas,SUBARU,Battery Electric Vehicle (BEV),18
+Kittitas,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+Kittitas,TESLA,Battery Electric Vehicle (BEV),532
+Kittitas,TOYOTA,Battery Electric Vehicle (BEV),16
+Kittitas,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),41
+Kittitas,VOLKSWAGEN,Battery Electric Vehicle (BEV),33
+Kittitas,VOLVO,Battery Electric Vehicle (BEV),10
+Kittitas,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),19
+Klickitat,AUDI,Battery Electric Vehicle (BEV),1
+Klickitat,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),7
+Klickitat,BMW,Battery Electric Vehicle (BEV),5
+Klickitat,BMW,Plug-in Hybrid Electric Vehicle (PHEV),9
+Klickitat,BRIGHTDROP,Battery Electric Vehicle (BEV),1
+Klickitat,CADILLAC,Battery Electric Vehicle (BEV),5
+Klickitat,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),1
+Klickitat,CHEVROLET,Battery Electric Vehicle (BEV),51
+Klickitat,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),12
+Klickitat,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),2
+Klickitat,FIAT,Battery Electric Vehicle (BEV),2
+Klickitat,FORD,Battery Electric Vehicle (BEV),45
+Klickitat,FORD,Plug-in Hybrid Electric Vehicle (PHEV),9
+Klickitat,HONDA,Battery Electric Vehicle (BEV),9
+Klickitat,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),3
+Klickitat,HYUNDAI,Battery Electric Vehicle (BEV),27
+Klickitat,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Klickitat,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),3
+Klickitat,KIA,Battery Electric Vehicle (BEV),18
+Klickitat,KIA,Plug-in Hybrid Electric Vehicle (PHEV),8
+Klickitat,LEXUS,Battery Electric Vehicle (BEV),1
+Klickitat,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),3
+Klickitat,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Klickitat,LUCID,Battery Electric Vehicle (BEV),1
+Klickitat,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1
+Klickitat,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),1
+Klickitat,MINI,Battery Electric Vehicle (BEV),2
+Klickitat,MINI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Klickitat,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Klickitat,NISSAN,Battery Electric Vehicle (BEV),17
+Klickitat,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Klickitat,POLESTAR,Battery Electric Vehicle (BEV),3
+Klickitat,PORSCHE,Battery Electric Vehicle (BEV),4
+Klickitat,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Klickitat,RIVIAN,Battery Electric Vehicle (BEV),27
+Klickitat,SUBARU,Battery Electric Vehicle (BEV),14
+Klickitat,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+Klickitat,TESLA,Battery Electric Vehicle (BEV),172
+Klickitat,TOYOTA,Battery Electric Vehicle (BEV),13
+Klickitat,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),65
+Klickitat,VOLKSWAGEN,Battery Electric Vehicle (BEV),13
+Klickitat,VOLVO,Battery Electric Vehicle (BEV),5
+Klickitat,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),12
+Lewis,ACURA,Battery Electric Vehicle (BEV),1
+Lewis,AUDI,Battery Electric Vehicle (BEV),5
+Lewis,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Lewis,BMW,Battery Electric Vehicle (BEV),12
+Lewis,BMW,Plug-in Hybrid Electric Vehicle (PHEV),15
+Lewis,CADILLAC,Battery Electric Vehicle (BEV),11
+Lewis,CHEVROLET,Battery Electric Vehicle (BEV),98
+Lewis,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),44
+Lewis,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),90
+Lewis,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),3
+Lewis,FIAT,Battery Electric Vehicle (BEV),4
+Lewis,FISKER,Battery Electric Vehicle (BEV),1
+Lewis,FORD,Battery Electric Vehicle (BEV),79
+Lewis,FORD,Plug-in Hybrid Electric Vehicle (PHEV),41
+Lewis,GENESIS,Battery Electric Vehicle (BEV),1
+Lewis,GMC,Battery Electric Vehicle (BEV),1
+Lewis,HONDA,Battery Electric Vehicle (BEV),18
+Lewis,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),9
+Lewis,HYUNDAI,Battery Electric Vehicle (BEV),38
+Lewis,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Lewis,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),85
+Lewis,KIA,Battery Electric Vehicle (BEV),51
+Lewis,KIA,Plug-in Hybrid Electric Vehicle (PHEV),17
+Lewis,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Lewis,LEXUS,Battery Electric Vehicle (BEV),1
+Lewis,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),2
+Lewis,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),3
+Lewis,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),13
+Lewis,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1
+Lewis,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),3
+Lewis,MINI,Battery Electric Vehicle (BEV),1
+Lewis,MINI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Lewis,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Lewis,NISSAN,Battery Electric Vehicle (BEV),70
+Lewis,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Lewis,POLESTAR,Battery Electric Vehicle (BEV),3
+Lewis,PORSCHE,Battery Electric Vehicle (BEV),1
+Lewis,RIVIAN,Battery Electric Vehicle (BEV),24
+Lewis,SMART,Battery Electric Vehicle (BEV),1
+Lewis,SUBARU,Battery Electric Vehicle (BEV),16
+Lewis,TESLA,Battery Electric Vehicle (BEV),503
+Lewis,TOYOTA,Battery Electric Vehicle (BEV),36
+Lewis,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),87
+Lewis,VOLKSWAGEN,Battery Electric Vehicle (BEV),37
+Lewis,VOLVO,Battery Electric Vehicle (BEV),6
+Lewis,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),10
+Lincoln,BMW,Plug-in Hybrid Electric Vehicle (PHEV),6
+Lincoln,CHEVROLET,Battery Electric Vehicle (BEV),10
+Lincoln,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),2
+Lincoln,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Lincoln,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Lincoln,FORD,Battery Electric Vehicle (BEV),2
+Lincoln,FORD,Plug-in Hybrid Electric Vehicle (PHEV),6
+Lincoln,GMC,Battery Electric Vehicle (BEV),2
+Lincoln,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),2
+Lincoln,HYUNDAI,Battery Electric Vehicle (BEV),2
+Lincoln,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Lincoln,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),4
+Lincoln,KIA,Battery Electric Vehicle (BEV),11
+Lincoln,KIA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Lincoln,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),1
+Lincoln,NISSAN,Battery Electric Vehicle (BEV),1
+Lincoln,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Lincoln,RIVIAN,Battery Electric Vehicle (BEV),3
+Lincoln,SUBARU,Battery Electric Vehicle (BEV),1
+Lincoln,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+Lincoln,TESLA,Battery Electric Vehicle (BEV),29
+Lincoln,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),9
+Lincoln,VOLKSWAGEN,Battery Electric Vehicle (BEV),1
+Lincoln,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Mason,ACURA,Battery Electric Vehicle (BEV),4
+Mason,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Mason,AUDI,Battery Electric Vehicle (BEV),14
+Mason,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),7
+Mason,BMW,Battery Electric Vehicle (BEV),29
+Mason,BMW,Plug-in Hybrid Electric Vehicle (PHEV),23
+Mason,BRIGHTDROP,Battery Electric Vehicle (BEV),2
+Mason,CADILLAC,Battery Electric Vehicle (BEV),15
+Mason,CHEVROLET,Battery Electric Vehicle (BEV),121
+Mason,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),50
+Mason,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),22
+Mason,DODGE,Battery Electric Vehicle (BEV),2
+Mason,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),5
+Mason,FIAT,Battery Electric Vehicle (BEV),4
+Mason,FISKER,Battery Electric Vehicle (BEV),1
+Mason,FISKER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Mason,FORD,Battery Electric Vehicle (BEV),92
+Mason,FORD,Plug-in Hybrid Electric Vehicle (PHEV),24
+Mason,GENESIS,Battery Electric Vehicle (BEV),1
+Mason,GMC,Battery Electric Vehicle (BEV),4
+Mason,HONDA,Battery Electric Vehicle (BEV),18
+Mason,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),2
+Mason,HYUNDAI,Battery Electric Vehicle (BEV),53
+Mason,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),11
+Mason,JAGUAR,Battery Electric Vehicle (BEV),1
+Mason,JEEP,Battery Electric Vehicle (BEV),2
+Mason,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),77
+Mason,KIA,Battery Electric Vehicle (BEV),71
+Mason,KIA,Plug-in Hybrid Electric Vehicle (PHEV),27
+Mason,LEXUS,Battery Electric Vehicle (BEV),5
+Mason,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),9
+Mason,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),6
+Mason,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),13
+Mason,MERCEDES-BENZ,Battery Electric Vehicle (BEV),9
+Mason,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),3
+Mason,MINI,Battery Electric Vehicle (BEV),3
+Mason,MINI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Mason,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),9
+Mason,NISSAN,Battery Electric Vehicle (BEV),92
+Mason,POLESTAR,Battery Electric Vehicle (BEV),6
+Mason,PORSCHE,Battery Electric Vehicle (BEV),3
+Mason,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),3
+Mason,RIVIAN,Battery Electric Vehicle (BEV),32
+Mason,SMART,Battery Electric Vehicle (BEV),2
+Mason,SUBARU,Battery Electric Vehicle (BEV),23
+Mason,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),3
+Mason,TESLA,Battery Electric Vehicle (BEV),580
+Mason,TOYOTA,Battery Electric Vehicle (BEV),20
+Mason,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),69
+Mason,VOLKSWAGEN,Battery Electric Vehicle (BEV),42
+Mason,VOLVO,Battery Electric Vehicle (BEV),10
+Mason,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),18
+Okanogan,AUDI,Battery Electric Vehicle (BEV),2
+Okanogan,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Okanogan,BMW,Battery Electric Vehicle (BEV),3
+Okanogan,BMW,Plug-in Hybrid Electric Vehicle (PHEV),3
+Okanogan,CADILLAC,Battery Electric Vehicle (BEV),3
+Okanogan,CHEVROLET,Battery Electric Vehicle (BEV),69
+Okanogan,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),10
+Okanogan,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),8
+Okanogan,FORD,Battery Electric Vehicle (BEV),39
+Okanogan,FORD,Plug-in Hybrid Electric Vehicle (PHEV),5
+Okanogan,GENESIS,Battery Electric Vehicle (BEV),1
+Okanogan,GMC,Battery Electric Vehicle (BEV),1
+Okanogan,HONDA,Battery Electric Vehicle (BEV),3
+Okanogan,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Okanogan,HYUNDAI,Battery Electric Vehicle (BEV),23
+Okanogan,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Okanogan,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),13
+Okanogan,KIA,Battery Electric Vehicle (BEV),12
+Okanogan,KIA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Okanogan,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),1
+Okanogan,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Okanogan,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),4
+Okanogan,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),1
+Okanogan,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),7
+Okanogan,NISSAN,Battery Electric Vehicle (BEV),13
+Okanogan,POLESTAR,Battery Electric Vehicle (BEV),3
+Okanogan,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Okanogan,RIVIAN,Battery Electric Vehicle (BEV),20
+Okanogan,SUBARU,Battery Electric Vehicle (BEV),20
+Okanogan,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+Okanogan,TESLA,Battery Electric Vehicle (BEV),135
+Okanogan,TOYOTA,Battery Electric Vehicle (BEV),7
+Okanogan,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),58
+Okanogan,VOLKSWAGEN,Battery Electric Vehicle (BEV),20
+Okanogan,VOLVO,Battery Electric Vehicle (BEV),3
+Okanogan,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),12
+Pacific,ACURA,Battery Electric Vehicle (BEV),1
+Pacific,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pacific,AUDI,Battery Electric Vehicle (BEV),2
+Pacific,BMW,Battery Electric Vehicle (BEV),3
+Pacific,BMW,Plug-in Hybrid Electric Vehicle (PHEV),10
+Pacific,CADILLAC,Battery Electric Vehicle (BEV),5
+Pacific,CHEVROLET,Battery Electric Vehicle (BEV),28
+Pacific,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),16
+Pacific,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),9
+Pacific,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Pacific,FORD,Battery Electric Vehicle (BEV),26
+Pacific,FORD,Plug-in Hybrid Electric Vehicle (PHEV),4
+Pacific,GENESIS,Battery Electric Vehicle (BEV),1
+Pacific,GMC,Battery Electric Vehicle (BEV),1
+Pacific,HONDA,Battery Electric Vehicle (BEV),5
+Pacific,HYUNDAI,Battery Electric Vehicle (BEV),13
+Pacific,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Pacific,JEEP,Battery Electric Vehicle (BEV),1
+Pacific,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),13
+Pacific,KIA,Battery Electric Vehicle (BEV),28
+Pacific,KIA,Plug-in Hybrid Electric Vehicle (PHEV),14
+Pacific,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),3
+Pacific,LUCID,Battery Electric Vehicle (BEV),1
+Pacific,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pacific,MERCEDES-BENZ,Battery Electric Vehicle (BEV),4
+Pacific,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pacific,MINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pacific,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Pacific,NISSAN,Battery Electric Vehicle (BEV),14
+Pacific,POLESTAR,Battery Electric Vehicle (BEV),2
+Pacific,RIVIAN,Battery Electric Vehicle (BEV),7
+Pacific,SUBARU,Battery Electric Vehicle (BEV),3
+Pacific,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pacific,TESLA,Battery Electric Vehicle (BEV),100
+Pacific,TOYOTA,Battery Electric Vehicle (BEV),14
+Pacific,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),44
+Pacific,VOLKSWAGEN,Battery Electric Vehicle (BEV),5
+Pacific,VOLVO,Battery Electric Vehicle (BEV),1
+Pacific,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),4
+Pend Oreille,AUDI,Battery Electric Vehicle (BEV),1
+Pend Oreille,BMW,Battery Electric Vehicle (BEV),1
+Pend Oreille,BMW,Plug-in Hybrid Electric Vehicle (PHEV),2
+Pend Oreille,CHEVROLET,Battery Electric Vehicle (BEV),12
+Pend Oreille,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),3
+Pend Oreille,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),3
+Pend Oreille,FORD,Battery Electric Vehicle (BEV),13
+Pend Oreille,FORD,Plug-in Hybrid Electric Vehicle (PHEV),2
+Pend Oreille,GMC,Battery Electric Vehicle (BEV),1
+Pend Oreille,HYUNDAI,Battery Electric Vehicle (BEV),2
+Pend Oreille,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pend Oreille,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),6
+Pend Oreille,KIA,Battery Electric Vehicle (BEV),4
+Pend Oreille,KIA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pend Oreille,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pend Oreille,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pend Oreille,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),2
+Pend Oreille,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1
+Pend Oreille,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Pend Oreille,NISSAN,Battery Electric Vehicle (BEV),8
+Pend Oreille,RIVIAN,Battery Electric Vehicle (BEV),2
+Pend Oreille,SUBARU,Battery Electric Vehicle (BEV),6
+Pend Oreille,TESLA,Battery Electric Vehicle (BEV),53
+Pend Oreille,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Pierce,ACURA,Battery Electric Vehicle (BEV),35
+Pierce,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),6
+Pierce,AUDI,Battery Electric Vehicle (BEV),302
+Pierce,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),139
+Pierce,AZURE DYNAMICS,Battery Electric Vehicle (BEV),1
+Pierce,BENTLEY,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pierce,BMW,Battery Electric Vehicle (BEV),399
+Pierce,BMW,Plug-in Hybrid Electric Vehicle (PHEV),576
+Pierce,BRIGHTDROP,Battery Electric Vehicle (BEV),22
+Pierce,CADILLAC,Battery Electric Vehicle (BEV),271
+Pierce,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),16
+Pierce,CHEVROLET,Battery Electric Vehicle (BEV),1355
+Pierce,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),437
+Pierce,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),360
+Pierce,DODGE,Battery Electric Vehicle (BEV),21
+Pierce,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),29
+Pierce,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Pierce,FIAT,Battery Electric Vehicle (BEV),49
+Pierce,FISKER,Battery Electric Vehicle (BEV),12
+Pierce,FISKER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Pierce,FORD,Battery Electric Vehicle (BEV),1242
+Pierce,FORD,Plug-in Hybrid Electric Vehicle (PHEV),475
+Pierce,GENESIS,Battery Electric Vehicle (BEV),24
+Pierce,GMC,Battery Electric Vehicle (BEV),83
+Pierce,HONDA,Battery Electric Vehicle (BEV),289
+Pierce,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),74
+Pierce,HYUNDAI,Battery Electric Vehicle (BEV),811
+Pierce,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),94
+Pierce,JAGUAR,Battery Electric Vehicle (BEV),15
+Pierce,JEEP,Battery Electric Vehicle (BEV),22
+Pierce,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),670
+Pierce,KIA,Battery Electric Vehicle (BEV),1048
+Pierce,KIA,Plug-in Hybrid Electric Vehicle (PHEV),559
+Pierce,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Pierce,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),18
+Pierce,LEXUS,Battery Electric Vehicle (BEV),126
+Pierce,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),141
+Pierce,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),91
+Pierce,LUCID,Battery Electric Vehicle (BEV),82
+Pierce,MAZDA,Battery Electric Vehicle (BEV),1
+Pierce,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),185
+Pierce,MERCEDES-BENZ,Battery Electric Vehicle (BEV),143
+Pierce,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),95
+Pierce,MINI,Battery Electric Vehicle (BEV),56
+Pierce,MINI,Plug-in Hybrid Electric Vehicle (PHEV),16
+Pierce,MITSUBISHI,Battery Electric Vehicle (BEV),7
+Pierce,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),86
+Pierce,MULLEN AUTOMOTIVE INC.,Battery Electric Vehicle (BEV),13
+Pierce,NISSAN,Battery Electric Vehicle (BEV),1351
+Pierce,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),4
+Pierce,POLESTAR,Battery Electric Vehicle (BEV),108
+Pierce,PORSCHE,Battery Electric Vehicle (BEV),59
+Pierce,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),49
+Pierce,RAM,Battery Electric Vehicle (BEV),2
+Pierce,RIVIAN,Battery Electric Vehicle (BEV),814
+Pierce,SMART,Battery Electric Vehicle (BEV),19
+Pierce,SUBARU,Battery Electric Vehicle (BEV),327
+Pierce,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),27
+Pierce,TESLA,Battery Electric Vehicle (BEV),9945
+Pierce,TOYOTA,Battery Electric Vehicle (BEV),283
+Pierce,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),893
+Pierce,VINFAST,Battery Electric Vehicle (BEV),1
+Pierce,VOLKSWAGEN,Battery Electric Vehicle (BEV),588
+Pierce,VOLVO,Battery Electric Vehicle (BEV),179
+Pierce,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),402
+San Juan,ACURA,Battery Electric Vehicle (BEV),1
+San Juan,AUDI,Battery Electric Vehicle (BEV),26
+San Juan,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),16
+San Juan,BMW,Battery Electric Vehicle (BEV),28
+San Juan,BMW,Plug-in Hybrid Electric Vehicle (PHEV),39
+San Juan,BRIGHTDROP,Battery Electric Vehicle (BEV),1
+San Juan,CADILLAC,Battery Electric Vehicle (BEV),4
+San Juan,CHEVROLET,Battery Electric Vehicle (BEV),143
+San Juan,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),28
+San Juan,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),9
+San Juan,FIAT,Battery Electric Vehicle (BEV),18
+San Juan,FISKER,Battery Electric Vehicle (BEV),2
+San Juan,FORD,Battery Electric Vehicle (BEV),59
+San Juan,FORD,Plug-in Hybrid Electric Vehicle (PHEV),13
+San Juan,GENESIS,Battery Electric Vehicle (BEV),1
+San Juan,GMC,Battery Electric Vehicle (BEV),1
+San Juan,HONDA,Battery Electric Vehicle (BEV),6
+San Juan,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),5
+San Juan,HYUNDAI,Battery Electric Vehicle (BEV),62
+San Juan,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),15
+San Juan,JEEP,Battery Electric Vehicle (BEV),1
+San Juan,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),16
+San Juan,KIA,Battery Electric Vehicle (BEV),42
+San Juan,KIA,Plug-in Hybrid Electric Vehicle (PHEV),19
+San Juan,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),3
+San Juan,LEXUS,Battery Electric Vehicle (BEV),2
+San Juan,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),5
+San Juan,LUCID,Battery Electric Vehicle (BEV),1
+San Juan,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),6
+San Juan,MERCEDES-BENZ,Battery Electric Vehicle (BEV),14
+San Juan,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),6
+San Juan,MINI,Battery Electric Vehicle (BEV),8
+San Juan,MINI,Plug-in Hybrid Electric Vehicle (PHEV),3
+San Juan,MITSUBISHI,Battery Electric Vehicle (BEV),2
+San Juan,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),6
+San Juan,NISSAN,Battery Electric Vehicle (BEV),209
+San Juan,POLESTAR,Battery Electric Vehicle (BEV),3
+San Juan,PORSCHE,Battery Electric Vehicle (BEV),8
+San Juan,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),9
+San Juan,RIVIAN,Battery Electric Vehicle (BEV),45
+San Juan,SMART,Battery Electric Vehicle (BEV),7
+San Juan,SUBARU,Battery Electric Vehicle (BEV),20
+San Juan,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+San Juan,TESLA,Battery Electric Vehicle (BEV),265
+San Juan,TOYOTA,Battery Electric Vehicle (BEV),16
+San Juan,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),73
+San Juan,VOLKSWAGEN,Battery Electric Vehicle (BEV),67
+San Juan,VOLVO,Battery Electric Vehicle (BEV),14
+San Juan,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),40
+Skagit,ACURA,Battery Electric Vehicle (BEV),4
+Skagit,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Skagit,AUDI,Battery Electric Vehicle (BEV),42
+Skagit,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),22
+Skagit,BMW,Battery Electric Vehicle (BEV),30
+Skagit,BMW,Plug-in Hybrid Electric Vehicle (PHEV),66
+Skagit,CADILLAC,Battery Electric Vehicle (BEV),29
+Skagit,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),2
+Skagit,CHEVROLET,Battery Electric Vehicle (BEV),295
+Skagit,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),87
+Skagit,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),34
+Skagit,DODGE,Battery Electric Vehicle (BEV),2
+Skagit,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Skagit,FIAT,Battery Electric Vehicle (BEV),8
+Skagit,FISKER,Battery Electric Vehicle (BEV),2
+Skagit,FISKER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Skagit,FORD,Battery Electric Vehicle (BEV),170
+Skagit,FORD,Plug-in Hybrid Electric Vehicle (PHEV),68
+Skagit,GENESIS,Battery Electric Vehicle (BEV),5
+Skagit,GMC,Battery Electric Vehicle (BEV),5
+Skagit,HONDA,Battery Electric Vehicle (BEV),30
+Skagit,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),13
+Skagit,HYUNDAI,Battery Electric Vehicle (BEV),196
+Skagit,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),18
+Skagit,JAGUAR,Battery Electric Vehicle (BEV),3
+Skagit,JEEP,Battery Electric Vehicle (BEV),3
+Skagit,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),90
+Skagit,KIA,Battery Electric Vehicle (BEV),131
+Skagit,KIA,Plug-in Hybrid Electric Vehicle (PHEV),79
+Skagit,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Skagit,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),2
+Skagit,LEXUS,Battery Electric Vehicle (BEV),1
+Skagit,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),15
+Skagit,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Skagit,LUCID,Battery Electric Vehicle (BEV),9
+Skagit,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),22
+Skagit,MERCEDES-BENZ,Battery Electric Vehicle (BEV),7
+Skagit,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),19
+Skagit,MINI,Battery Electric Vehicle (BEV),8
+Skagit,MINI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Skagit,MITSUBISHI,Battery Electric Vehicle (BEV),1
+Skagit,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),13
+Skagit,NISSAN,Battery Electric Vehicle (BEV),213
+Skagit,POLESTAR,Battery Electric Vehicle (BEV),19
+Skagit,PORSCHE,Battery Electric Vehicle (BEV),14
+Skagit,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),5
+Skagit,RAM,Battery Electric Vehicle (BEV),3
+Skagit,RIVIAN,Battery Electric Vehicle (BEV),228
+Skagit,SMART,Battery Electric Vehicle (BEV),5
+Skagit,SUBARU,Battery Electric Vehicle (BEV),37
+Skagit,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),4
+Skagit,TESLA,Battery Electric Vehicle (BEV),1155
+Skagit,TOYOTA,Battery Electric Vehicle (BEV),45
+Skagit,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),181
+Skagit,VOLKSWAGEN,Battery Electric Vehicle (BEV),119
+Skagit,VOLVO,Battery Electric Vehicle (BEV),40
+Skagit,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),53
+Skagit,WORKHORSE,Battery Electric Vehicle (BEV),1
+Skamania,AUDI,Battery Electric Vehicle (BEV),5
+Skamania,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Skamania,BMW,Battery Electric Vehicle (BEV),2
+Skamania,BMW,Plug-in Hybrid Electric Vehicle (PHEV),3
+Skamania,CHEVROLET,Battery Electric Vehicle (BEV),20
+Skamania,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),6
+Skamania,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),4
+Skamania,FORD,Battery Electric Vehicle (BEV),20
+Skamania,FORD,Plug-in Hybrid Electric Vehicle (PHEV),3
+Skamania,HONDA,Battery Electric Vehicle (BEV),3
+Skamania,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Skamania,HYUNDAI,Battery Electric Vehicle (BEV),15
+Skamania,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Skamania,JEEP,Battery Electric Vehicle (BEV),1
+Skamania,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),3
+Skamania,KIA,Battery Electric Vehicle (BEV),11
+Skamania,KIA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Skamania,LUCID,Battery Electric Vehicle (BEV),1
+Skamania,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),3
+Skamania,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1
+Skamania,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Skamania,NISSAN,Battery Electric Vehicle (BEV),10
+Skamania,POLESTAR,Battery Electric Vehicle (BEV),7
+Skamania,RAM,Battery Electric Vehicle (BEV),1
+Skamania,RIVIAN,Battery Electric Vehicle (BEV),10
+Skamania,SUBARU,Battery Electric Vehicle (BEV),12
+Skamania,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+Skamania,TESLA,Battery Electric Vehicle (BEV),116
+Skamania,TOYOTA,Battery Electric Vehicle (BEV),5
+Skamania,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),27
+Skamania,VOLKSWAGEN,Battery Electric Vehicle (BEV),12
+Skamania,VOLVO,Battery Electric Vehicle (BEV),2
+Skamania,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),3
+Snohomish,ACURA,Battery Electric Vehicle (BEV),53
+Snohomish,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),10
+Snohomish,AUDI,Battery Electric Vehicle (BEV),404
+Snohomish,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),157
+Snohomish,BENTLEY,Plug-in Hybrid Electric Vehicle (PHEV),1
+Snohomish,BMW,Battery Electric Vehicle (BEV),663
+Snohomish,BMW,Plug-in Hybrid Electric Vehicle (PHEV),706
+Snohomish,BRIGHTDROP,Battery Electric Vehicle (BEV),11
+Snohomish,CADILLAC,Battery Electric Vehicle (BEV),538
+Snohomish,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),11
+Snohomish,CHEVROLET,Battery Electric Vehicle (BEV),1673
+Snohomish,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),481
+Snohomish,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),374
+Snohomish,DODGE,Battery Electric Vehicle (BEV),10
+Snohomish,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),19
+Snohomish,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Snohomish,FIAT,Battery Electric Vehicle (BEV),67
+Snohomish,FISKER,Battery Electric Vehicle (BEV),16
+Snohomish,FISKER,Plug-in Hybrid Electric Vehicle (PHEV),1
+Snohomish,FORD,Battery Electric Vehicle (BEV),1563
+Snohomish,FORD,Plug-in Hybrid Electric Vehicle (PHEV),440
+Snohomish,GENESIS,Battery Electric Vehicle (BEV),98
+Snohomish,GMC,Battery Electric Vehicle (BEV),85
+Snohomish,HONDA,Battery Electric Vehicle (BEV),332
+Snohomish,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),100
+Snohomish,HYUNDAI,Battery Electric Vehicle (BEV),1363
+Snohomish,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),160
+Snohomish,JAGUAR,Battery Electric Vehicle (BEV),18
+Snohomish,JEEP,Battery Electric Vehicle (BEV),34
+Snohomish,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),640
+Snohomish,KIA,Battery Electric Vehicle (BEV),1333
+Snohomish,KIA,Plug-in Hybrid Electric Vehicle (PHEV),468
+Snohomish,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),4
+Snohomish,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),19
+Snohomish,LEXUS,Battery Electric Vehicle (BEV),131
+Snohomish,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),130
+Snohomish,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),60
+Snohomish,LUCID,Battery Electric Vehicle (BEV),104
+Snohomish,MAZDA,Battery Electric Vehicle (BEV),4
+Snohomish,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),271
+Snohomish,MCLAREN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Snohomish,MERCEDES-BENZ,Battery Electric Vehicle (BEV),281
+Snohomish,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),150
+Snohomish,MINI,Battery Electric Vehicle (BEV),90
+Snohomish,MINI,Plug-in Hybrid Electric Vehicle (PHEV),13
+Snohomish,MITSUBISHI,Battery Electric Vehicle (BEV),3
+Snohomish,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),108
+Snohomish,MULLEN AUTOMOTIVE INC.,Battery Electric Vehicle (BEV),1
+Snohomish,NISSAN,Battery Electric Vehicle (BEV),2050
+Snohomish,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),16
+Snohomish,POLESTAR,Battery Electric Vehicle (BEV),156
+Snohomish,PORSCHE,Battery Electric Vehicle (BEV),118
+Snohomish,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),54
+Snohomish,RAM,Battery Electric Vehicle (BEV),4
+Snohomish,RIVIAN,Battery Electric Vehicle (BEV),1070
+Snohomish,SMART,Battery Electric Vehicle (BEV),11
+Snohomish,SUBARU,Battery Electric Vehicle (BEV),344
+Snohomish,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),28
+Snohomish,TESLA,Battery Electric Vehicle (BEV),17960
+Snohomish,TOYOTA,Battery Electric Vehicle (BEV),468
+Snohomish,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),1001
+Snohomish,VINFAST,Battery Electric Vehicle (BEV),1
+Snohomish,VOLKSWAGEN,Battery Electric Vehicle (BEV),896
+Snohomish,VOLVO,Battery Electric Vehicle (BEV),330
+Snohomish,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),548
+Spokane,ACURA,Battery Electric Vehicle (BEV),17
+Spokane,AUDI,Battery Electric Vehicle (BEV),99
+Spokane,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),66
+Spokane,BMW,Battery Electric Vehicle (BEV),112
+Spokane,BMW,Plug-in Hybrid Electric Vehicle (PHEV),236
+Spokane,BRIGHTDROP,Battery Electric Vehicle (BEV),2
+Spokane,CADILLAC,Battery Electric Vehicle (BEV),57
+Spokane,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),2
+Spokane,CHEVROLET,Battery Electric Vehicle (BEV),449
+Spokane,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),206
+Spokane,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),181
+Spokane,DODGE,Battery Electric Vehicle (BEV),6
+Spokane,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),11
+Spokane,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Spokane,FIAT,Battery Electric Vehicle (BEV),21
+Spokane,FISKER,Battery Electric Vehicle (BEV),3
+Spokane,FORD,Battery Electric Vehicle (BEV),467
+Spokane,FORD,Plug-in Hybrid Electric Vehicle (PHEV),149
+Spokane,GENESIS,Battery Electric Vehicle (BEV),4
+Spokane,GMC,Battery Electric Vehicle (BEV),43
+Spokane,HONDA,Battery Electric Vehicle (BEV),62
+Spokane,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),33
+Spokane,HYUNDAI,Battery Electric Vehicle (BEV),262
+Spokane,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),49
+Spokane,JAGUAR,Battery Electric Vehicle (BEV),4
+Spokane,JEEP,Battery Electric Vehicle (BEV),3
+Spokane,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),380
+Spokane,KIA,Battery Electric Vehicle (BEV),360
+Spokane,KIA,Plug-in Hybrid Electric Vehicle (PHEV),159
+Spokane,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Spokane,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),10
+Spokane,LEXUS,Battery Electric Vehicle (BEV),32
+Spokane,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),68
+Spokane,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),34
+Spokane,LUCID,Battery Electric Vehicle (BEV),11
+Spokane,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),73
+Spokane,MERCEDES-BENZ,Battery Electric Vehicle (BEV),30
+Spokane,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),45
+Spokane,MINI,Battery Electric Vehicle (BEV),21
+Spokane,MINI,Plug-in Hybrid Electric Vehicle (PHEV),8
+Spokane,MITSUBISHI,Battery Electric Vehicle (BEV),2
+Spokane,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),99
+Spokane,MULLEN AUTOMOTIVE INC.,Battery Electric Vehicle (BEV),3
+Spokane,NISSAN,Battery Electric Vehicle (BEV),317
+Spokane,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Spokane,POLESTAR,Battery Electric Vehicle (BEV),22
+Spokane,PORSCHE,Battery Electric Vehicle (BEV),33
+Spokane,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),40
+Spokane,RIVIAN,Battery Electric Vehicle (BEV),376
+Spokane,ROLLS-ROYCE,Battery Electric Vehicle (BEV),1
+Spokane,SMART,Battery Electric Vehicle (BEV),7
+Spokane,SUBARU,Battery Electric Vehicle (BEV),309
+Spokane,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),6
+Spokane,TESLA,Battery Electric Vehicle (BEV),3156
+Spokane,TOYOTA,Battery Electric Vehicle (BEV),128
+Spokane,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),378
+Spokane,VOLKSWAGEN,Battery Electric Vehicle (BEV),192
+Spokane,VOLVO,Battery Electric Vehicle (BEV),17
+Spokane,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),110
+Spokane,WHEEGO ELECTRIC CARS,Plug-in Hybrid Electric Vehicle (PHEV),1
+Stevens,ACURA,Battery Electric Vehicle (BEV),1
+Stevens,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),1
+Stevens,AUDI,Battery Electric Vehicle (BEV),4
+Stevens,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Stevens,BMW,Battery Electric Vehicle (BEV),6
+Stevens,BMW,Plug-in Hybrid Electric Vehicle (PHEV),9
+Stevens,CADILLAC,Battery Electric Vehicle (BEV),4
+Stevens,CHEVROLET,Battery Electric Vehicle (BEV),44
+Stevens,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),18
+Stevens,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),3
+Stevens,FIAT,Battery Electric Vehicle (BEV),2
+Stevens,FORD,Battery Electric Vehicle (BEV),22
+Stevens,FORD,Plug-in Hybrid Electric Vehicle (PHEV),13
+Stevens,HONDA,Battery Electric Vehicle (BEV),1
+Stevens,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Stevens,HYUNDAI,Battery Electric Vehicle (BEV),8
+Stevens,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Stevens,JEEP,Battery Electric Vehicle (BEV),1
+Stevens,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),21
+Stevens,KIA,Battery Electric Vehicle (BEV),12
+Stevens,KIA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Stevens,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),3
+Stevens,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),3
+Stevens,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),3
+Stevens,MERCEDES-BENZ,Battery Electric Vehicle (BEV),1
+Stevens,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),1
+Stevens,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),11
+Stevens,NISSAN,Battery Electric Vehicle (BEV),12
+Stevens,RAM,Battery Electric Vehicle (BEV),1
+Stevens,RIVIAN,Battery Electric Vehicle (BEV),5
+Stevens,SMART,Battery Electric Vehicle (BEV),1
+Stevens,SUBARU,Battery Electric Vehicle (BEV),11
+Stevens,TESLA,Battery Electric Vehicle (BEV),134
+Stevens,TOYOTA,Battery Electric Vehicle (BEV),19
+Stevens,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),34
+Stevens,VOLKSWAGEN,Battery Electric Vehicle (BEV),7
+Stevens,VOLVO,Battery Electric Vehicle (BEV),1
+Stevens,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),4
+Thurston,ACURA,Battery Electric Vehicle (BEV),12
+Thurston,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),7
+Thurston,AUDI,Battery Electric Vehicle (BEV),63
+Thurston,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),53
+Thurston,BMW,Battery Electric Vehicle (BEV),104
+Thurston,BMW,Plug-in Hybrid Electric Vehicle (PHEV),155
+Thurston,BRIGHTDROP,Battery Electric Vehicle (BEV),2
+Thurston,CADILLAC,Battery Electric Vehicle (BEV),87
+Thurston,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),5
+Thurston,CHEVROLET,Battery Electric Vehicle (BEV),1028
+Thurston,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),281
+Thurston,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),173
+Thurston,DODGE,Battery Electric Vehicle (BEV),7
+Thurston,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),8
+Thurston,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Thurston,FIAT,Battery Electric Vehicle (BEV),45
+Thurston,FISKER,Battery Electric Vehicle (BEV),2
+Thurston,FORD,Battery Electric Vehicle (BEV),817
+Thurston,FORD,Plug-in Hybrid Electric Vehicle (PHEV),207
+Thurston,GENESIS,Battery Electric Vehicle (BEV),17
+Thurston,GMC,Battery Electric Vehicle (BEV),25
+Thurston,HONDA,Battery Electric Vehicle (BEV),96
+Thurston,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),41
+Thurston,HYUNDAI,Battery Electric Vehicle (BEV),474
+Thurston,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),75
+Thurston,JAGUAR,Battery Electric Vehicle (BEV),3
+Thurston,JEEP,Battery Electric Vehicle (BEV),10
+Thurston,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),273
+Thurston,KIA,Battery Electric Vehicle (BEV),506
+Thurston,KIA,Plug-in Hybrid Electric Vehicle (PHEV),244
+Thurston,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),4
+Thurston,LEXUS,Battery Electric Vehicle (BEV),30
+Thurston,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),47
+Thurston,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),19
+Thurston,LUCID,Battery Electric Vehicle (BEV),19
+Thurston,MAZDA,Battery Electric Vehicle (BEV),1
+Thurston,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),69
+Thurston,MERCEDES-BENZ,Battery Electric Vehicle (BEV),29
+Thurston,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),23
+Thurston,MINI,Battery Electric Vehicle (BEV),23
+Thurston,MINI,Plug-in Hybrid Electric Vehicle (PHEV),9
+Thurston,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),135
+Thurston,NISSAN,Battery Electric Vehicle (BEV),695
+Thurston,POLESTAR,Battery Electric Vehicle (BEV),37
+Thurston,PORSCHE,Battery Electric Vehicle (BEV),20
+Thurston,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),5
+Thurston,RAM,Battery Electric Vehicle (BEV),2
+Thurston,RIVIAN,Battery Electric Vehicle (BEV),182
+Thurston,SMART,Battery Electric Vehicle (BEV),11
+Thurston,SUBARU,Battery Electric Vehicle (BEV),116
+Thurston,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),16
+Thurston,TESLA,Battery Electric Vehicle (BEV),3502
+Thurston,TOYOTA,Battery Electric Vehicle (BEV),166
+Thurston,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),555
+Thurston,VOLKSWAGEN,Battery Electric Vehicle (BEV),447
+Thurston,VOLVO,Battery Electric Vehicle (BEV),78
+Thurston,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),140
+Thurston,WHEEGO ELECTRIC CARS,Plug-in Hybrid Electric Vehicle (PHEV),1
+Wahkiakum,BMW,Plug-in Hybrid Electric Vehicle (PHEV),3
+Wahkiakum,CHEVROLET,Battery Electric Vehicle (BEV),13
+Wahkiakum,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),5
+Wahkiakum,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),2
+Wahkiakum,FORD,Battery Electric Vehicle (BEV),6
+Wahkiakum,FORD,Plug-in Hybrid Electric Vehicle (PHEV),3
+Wahkiakum,HONDA,Battery Electric Vehicle (BEV),2
+Wahkiakum,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),2
+Wahkiakum,HYUNDAI,Battery Electric Vehicle (BEV),4
+Wahkiakum,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),5
+Wahkiakum,KIA,Battery Electric Vehicle (BEV),3
+Wahkiakum,KIA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Wahkiakum,LUCID,Battery Electric Vehicle (BEV),1
+Wahkiakum,NISSAN,Battery Electric Vehicle (BEV),3
+Wahkiakum,RIVIAN,Battery Electric Vehicle (BEV),2
+Wahkiakum,SUBARU,Battery Electric Vehicle (BEV),1
+Wahkiakum,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+Wahkiakum,TESLA,Battery Electric Vehicle (BEV),30
+Wahkiakum,TOYOTA,Battery Electric Vehicle (BEV),3
+Wahkiakum,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),13
+Wahkiakum,VOLKSWAGEN,Battery Electric Vehicle (BEV),3
+Wahkiakum,VOLVO,Battery Electric Vehicle (BEV),1
+Wahkiakum,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Walla Walla,AUDI,Battery Electric Vehicle (BEV),6
+Walla Walla,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),9
+Walla Walla,BMW,Battery Electric Vehicle (BEV),10
+Walla Walla,BMW,Plug-in Hybrid Electric Vehicle (PHEV),25
+Walla Walla,CADILLAC,Battery Electric Vehicle (BEV),7
+Walla Walla,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),1
+Walla Walla,CHEVROLET,Battery Electric Vehicle (BEV),47
+Walla Walla,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),23
+Walla Walla,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),12
+Walla Walla,FIAT,Battery Electric Vehicle (BEV),3
+Walla Walla,FORD,Battery Electric Vehicle (BEV),61
+Walla Walla,FORD,Plug-in Hybrid Electric Vehicle (PHEV),9
+Walla Walla,GMC,Battery Electric Vehicle (BEV),2
+Walla Walla,HONDA,Battery Electric Vehicle (BEV),13
+Walla Walla,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),9
+Walla Walla,HYUNDAI,Battery Electric Vehicle (BEV),21
+Walla Walla,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Walla Walla,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),28
+Walla Walla,KIA,Battery Electric Vehicle (BEV),19
+Walla Walla,KIA,Plug-in Hybrid Electric Vehicle (PHEV),11
+Walla Walla,LEXUS,Battery Electric Vehicle (BEV),3
+Walla Walla,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),6
+Walla Walla,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),2
+Walla Walla,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),5
+Walla Walla,MERCEDES-BENZ,Battery Electric Vehicle (BEV),4
+Walla Walla,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),7
+Walla Walla,MINI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Walla Walla,MITSUBISHI,Battery Electric Vehicle (BEV),1
+Walla Walla,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Walla Walla,NISSAN,Battery Electric Vehicle (BEV),61
+Walla Walla,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Walla Walla,POLESTAR,Battery Electric Vehicle (BEV),4
+Walla Walla,PORSCHE,Battery Electric Vehicle (BEV),1
+Walla Walla,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Walla Walla,RAM,Battery Electric Vehicle (BEV),1
+Walla Walla,RIVIAN,Battery Electric Vehicle (BEV),30
+Walla Walla,SUBARU,Battery Electric Vehicle (BEV),10
+Walla Walla,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),4
+Walla Walla,TESLA,Battery Electric Vehicle (BEV),285
+Walla Walla,TOYOTA,Battery Electric Vehicle (BEV),23
+Walla Walla,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),93
+Walla Walla,VOLKSWAGEN,Battery Electric Vehicle (BEV),19
+Walla Walla,VOLVO,Battery Electric Vehicle (BEV),4
+Walla Walla,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),14
+Whatcom,ACURA,Battery Electric Vehicle (BEV),6
+Whatcom,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Whatcom,AUDI,Battery Electric Vehicle (BEV),134
+Whatcom,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),82
+Whatcom,AZURE DYNAMICS,Battery Electric Vehicle (BEV),1
+Whatcom,BMW,Battery Electric Vehicle (BEV),73
+Whatcom,BMW,Plug-in Hybrid Electric Vehicle (PHEV),109
+Whatcom,BRIGHTDROP,Battery Electric Vehicle (BEV),4
+Whatcom,CADILLAC,Battery Electric Vehicle (BEV),54
+Whatcom,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),3
+Whatcom,CHEVROLET,Battery Electric Vehicle (BEV),505
+Whatcom,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),170
+Whatcom,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),107
+Whatcom,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),3
+Whatcom,FERRARI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Whatcom,FIAT,Battery Electric Vehicle (BEV),30
+Whatcom,FISKER,Battery Electric Vehicle (BEV),3
+Whatcom,FORD,Battery Electric Vehicle (BEV),318
+Whatcom,FORD,Plug-in Hybrid Electric Vehicle (PHEV),107
+Whatcom,GENESIS,Battery Electric Vehicle (BEV),12
+Whatcom,GMC,Battery Electric Vehicle (BEV),11
+Whatcom,HONDA,Battery Electric Vehicle (BEV),70
+Whatcom,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),28
+Whatcom,HYUNDAI,Battery Electric Vehicle (BEV),334
+Whatcom,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),56
+Whatcom,JAGUAR,Battery Electric Vehicle (BEV),1
+Whatcom,JEEP,Battery Electric Vehicle (BEV),2
+Whatcom,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),182
+Whatcom,KIA,Battery Electric Vehicle (BEV),309
+Whatcom,KIA,Plug-in Hybrid Electric Vehicle (PHEV),188
+Whatcom,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),8
+Whatcom,LEXUS,Battery Electric Vehicle (BEV),4
+Whatcom,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),19
+Whatcom,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),8
+Whatcom,LUCID,Battery Electric Vehicle (BEV),22
+Whatcom,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),28
+Whatcom,MERCEDES-BENZ,Battery Electric Vehicle (BEV),48
+Whatcom,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),44
+Whatcom,MINI,Battery Electric Vehicle (BEV),11
+Whatcom,MINI,Plug-in Hybrid Electric Vehicle (PHEV),5
+Whatcom,MITSUBISHI,Battery Electric Vehicle (BEV),3
+Whatcom,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),42
+Whatcom,MULLEN AUTOMOTIVE INC.,Battery Electric Vehicle (BEV),2
+Whatcom,NISSAN,Battery Electric Vehicle (BEV),746
+Whatcom,NISSAN,Plug-in Hybrid Electric Vehicle (PHEV),1
+Whatcom,POLESTAR,Battery Electric Vehicle (BEV),44
+Whatcom,PORSCHE,Battery Electric Vehicle (BEV),17
+Whatcom,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),14
+Whatcom,RIVIAN,Battery Electric Vehicle (BEV),204
+Whatcom,SMART,Battery Electric Vehicle (BEV),8
+Whatcom,SUBARU,Battery Electric Vehicle (BEV),142
+Whatcom,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),14
+Whatcom,TESLA,Battery Electric Vehicle (BEV),2214
+Whatcom,TH!NK,Battery Electric Vehicle (BEV),2
+Whatcom,TOYOTA,Battery Electric Vehicle (BEV),154
+Whatcom,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),411
+Whatcom,VOLKSWAGEN,Battery Electric Vehicle (BEV),350
+Whatcom,VOLVO,Battery Electric Vehicle (BEV),46
+Whatcom,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),132
+Whitman,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),2
+Whitman,BMW,Battery Electric Vehicle (BEV),7
+Whitman,BMW,Plug-in Hybrid Electric Vehicle (PHEV),15
+Whitman,CADILLAC,Battery Electric Vehicle (BEV),4
+Whitman,CHEVROLET,Battery Electric Vehicle (BEV),54
+Whitman,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),21
+Whitman,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),8
+Whitman,DODGE,Battery Electric Vehicle (BEV),1
+Whitman,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),1
+Whitman,FISKER,Battery Electric Vehicle (BEV),2
+Whitman,FORD,Battery Electric Vehicle (BEV),50
+Whitman,FORD,Plug-in Hybrid Electric Vehicle (PHEV),17
+Whitman,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),1
+Whitman,HYUNDAI,Battery Electric Vehicle (BEV),14
+Whitman,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),3
+Whitman,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),18
+Whitman,KIA,Battery Electric Vehicle (BEV),20
+Whitman,KIA,Plug-in Hybrid Electric Vehicle (PHEV),7
+Whitman,LEXUS,Battery Electric Vehicle (BEV),2
+Whitman,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),3
+Whitman,LUCID,Battery Electric Vehicle (BEV),1
+Whitman,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),7
+Whitman,MERCEDES-BENZ,Battery Electric Vehicle (BEV),2
+Whitman,MINI,Battery Electric Vehicle (BEV),2
+Whitman,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),6
+Whitman,NISSAN,Battery Electric Vehicle (BEV),27
+Whitman,POLESTAR,Battery Electric Vehicle (BEV),1
+Whitman,PORSCHE,Battery Electric Vehicle (BEV),2
+Whitman,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),2
+Whitman,RIVIAN,Battery Electric Vehicle (BEV),8
+Whitman,SUBARU,Battery Electric Vehicle (BEV),20
+Whitman,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),2
+Whitman,TESLA,Battery Electric Vehicle (BEV),221
+Whitman,TOYOTA,Battery Electric Vehicle (BEV),11
+Whitman,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),65
+Whitman,VOLKSWAGEN,Battery Electric Vehicle (BEV),13
+Whitman,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),7
+Yakima,ACURA,Battery Electric Vehicle (BEV),3
+Yakima,ALFA ROMEO,Plug-in Hybrid Electric Vehicle (PHEV),2
+Yakima,AUDI,Battery Electric Vehicle (BEV),22
+Yakima,AUDI,Plug-in Hybrid Electric Vehicle (PHEV),12
+Yakima,BMW,Battery Electric Vehicle (BEV),21
+Yakima,BMW,Plug-in Hybrid Electric Vehicle (PHEV),58
+Yakima,BRIGHTDROP,Battery Electric Vehicle (BEV),1
+Yakima,CADILLAC,Battery Electric Vehicle (BEV),27
+Yakima,CADILLAC,Plug-in Hybrid Electric Vehicle (PHEV),2
+Yakima,CHEVROLET,Battery Electric Vehicle (BEV),119
+Yakima,CHEVROLET,Plug-in Hybrid Electric Vehicle (PHEV),54
+Yakima,CHRYSLER,Plug-in Hybrid Electric Vehicle (PHEV),23
+Yakima,DODGE,Plug-in Hybrid Electric Vehicle (PHEV),9
+Yakima,FIAT,Battery Electric Vehicle (BEV),5
+Yakima,FORD,Battery Electric Vehicle (BEV),66
+Yakima,FORD,Plug-in Hybrid Electric Vehicle (PHEV),23
+Yakima,GENESIS,Battery Electric Vehicle (BEV),2
+Yakima,GMC,Battery Electric Vehicle (BEV),8
+Yakima,HONDA,Battery Electric Vehicle (BEV),28
+Yakima,HONDA,Plug-in Hybrid Electric Vehicle (PHEV),3
+Yakima,HYUNDAI,Battery Electric Vehicle (BEV),43
+Yakima,HYUNDAI,Plug-in Hybrid Electric Vehicle (PHEV),9
+Yakima,JEEP,Battery Electric Vehicle (BEV),3
+Yakima,JEEP,Plug-in Hybrid Electric Vehicle (PHEV),98
+Yakima,KIA,Battery Electric Vehicle (BEV),52
+Yakima,KIA,Plug-in Hybrid Electric Vehicle (PHEV),31
+Yakima,LAMBORGHINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Yakima,LAND ROVER,Plug-in Hybrid Electric Vehicle (PHEV),4
+Yakima,LEXUS,Battery Electric Vehicle (BEV),3
+Yakima,LEXUS,Plug-in Hybrid Electric Vehicle (PHEV),13
+Yakima,LINCOLN,Plug-in Hybrid Electric Vehicle (PHEV),7
+Yakima,LUCID,Battery Electric Vehicle (BEV),11
+Yakima,MAZDA,Plug-in Hybrid Electric Vehicle (PHEV),11
+Yakima,MERCEDES-BENZ,Battery Electric Vehicle (BEV),12
+Yakima,MERCEDES-BENZ,Plug-in Hybrid Electric Vehicle (PHEV),21
+Yakima,MINI,Plug-in Hybrid Electric Vehicle (PHEV),1
+Yakima,MITSUBISHI,Plug-in Hybrid Electric Vehicle (PHEV),11
+Yakima,NISSAN,Battery Electric Vehicle (BEV),61
+Yakima,POLESTAR,Battery Electric Vehicle (BEV),5
+Yakima,PORSCHE,Battery Electric Vehicle (BEV),6
+Yakima,PORSCHE,Plug-in Hybrid Electric Vehicle (PHEV),9
+Yakima,RIVIAN,Battery Electric Vehicle (BEV),58
+Yakima,SMART,Battery Electric Vehicle (BEV),2
+Yakima,SUBARU,Battery Electric Vehicle (BEV),40
+Yakima,SUBARU,Plug-in Hybrid Electric Vehicle (PHEV),7
+Yakima,TESLA,Battery Electric Vehicle (BEV),993
+Yakima,TOYOTA,Battery Electric Vehicle (BEV),29
+Yakima,TOYOTA,Plug-in Hybrid Electric Vehicle (PHEV),144
+Yakima,VOLKSWAGEN,Battery Electric Vehicle (BEV),41
+Yakima,VOLVO,Battery Electric Vehicle (BEV),7
+Yakima,VOLVO,Plug-in Hybrid Electric Vehicle (PHEV),30
