@@ -1,5 +1,3 @@
-# FinalProject-EnterpriseAnalytics-ZahiraSalsabila
-
 # Where Should Washington Add Public EV Chargers?
 UAS Enterprise Analytics (ISYS6933003)
 Name: Zahira Salsabila Khairunnisa | NIM: 2802496312 | Class: LA18
@@ -14,7 +12,7 @@ Washington went from 21,794 registered EVs in January 2017 to 295,527 in October
 - KQ4 (prescriptive): How should 754 new public ports be split across counties?
 
 ## Dashboard
-[public Power BI link]
+https://app.powerbi.com/view?r=eyJrIjoiZGJiYTIyN2YtMjA3ZS00ZjE0LTg4YjctMjI3YzhmMzM4OGNlIiwidCI6IjM0ODViOTYzLTgyYmEtNGE2Zi04MTBmLWI1Y2MyMjZmZjg5OCIsImMiOjEwfQ%3D%3D
 
 ## Data sources
 | Data | Source | License |
@@ -24,7 +22,7 @@ Washington went from 21,794 registered EVs in January 2017 to 295,527 in October
 | Alternative Fuel Stations (EV, public, WA) | https://afdc.energy.gov/data_download | Free to use for any purpose, provided as is |
 
 ## What's in this repo
-- `report/Report_[NIM]_[Name].pdf`: final report
+- `report/Report_2802496312_ZahiraSalsabilaK.pdf`: final report
 - `notebook/Project_Analysis_2802496312_Zahira_Salsabila.ipynb`: the full analysis
 - `dashboard/`: Power BI file and screenshots
 - `pipeline/data_pipeline.png`: pipeline diagram
